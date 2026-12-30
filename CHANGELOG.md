@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.3.0 (unreleased)
+## 1.3.0
 
 - Rime is no longer in active maintenance. The Claude desktop app now opens markdown files already rendered, which covers most of what we built Rime for. This is the last planned release. The extension's code is unchanged from 1.2.11.
 - Update development dependencies. Rime ships with no third-party runtime dependencies.
