@@ -2,6 +2,8 @@
 
 **Auto-preview for markdown in VS Code.**
 
+> **Rime is no longer in active maintenance (December 2026).** We built it to read the documents Claude Code writes, and the Claude desktop app now opens markdown files already rendered. v1.3.0 is the last planned release. Rime still works and stays available, but a future VS Code update may break it. The source stays here under the same licence.
+
 Rime opens VS Code's built-in markdown preview whenever you open a `.md` file, and bundles a reading-optimised stylesheet. No clicks, no configuration. Designed for markdown-heavy workspaces — consulting deliverables, meeting notes, project documentation — where you almost always want to see the rendered version.
 
 ![Light mode](https://raw.githubusercontent.com/snowmeltio/rime/main/media/screenshot-light.png) ![Dark mode](https://raw.githubusercontent.com/snowmeltio/rime/main/media/screenshot-dark.png)
